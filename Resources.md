@@ -1,6 +1,7 @@
 # Relevant Resources:
  
-
+* git
+  * http://jonas.nitro.dk/git/quick-reference.html
 * Node.JS Docs
   *  https://nodejs.org/dist/latest-v12.x/docs/api/
 * Discord.js Docs
