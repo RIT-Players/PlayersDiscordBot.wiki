@@ -8,5 +8,6 @@ After installing the dependencies, create a file in the top level directory call
 {
 tokens: "your bot's token here"
 }
+```
 
 ```node src/players.js```
