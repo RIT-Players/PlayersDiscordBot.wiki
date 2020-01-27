@@ -13,14 +13,14 @@ Requirements of the bot:
 * Archive Bot
     * Folder structure of show and then channels.
     * Similar to facebook message download. .json file?
-Search by naming convention and then return all the photos that fit that description.
-Might return a text document with links to all those photos that fit that.
-Self assignable roles
-Pronouns
-Interest Tags
-Special Event Tags
-Admin add in bulk
-Fun fact generator, cleverbot? 
-Not cleverbot, a list of predetermined questions you can ask.
-Channel for interacting
-Some functions for BOT commands and some functions for the channels
+* Search by naming convention and then return all the photos that fit that description.
+    *Might return a text document with links to all those photos that fit that.
+* Self assignable roles
+    * Pronouns
+    * Interest Tags
+    * Special Event Tags
+    * Admin add in bulk
+* Fun fact generator, cleverbot? 
+    * Not cleverbot, a list of predetermined questions you can ask.
+    * Channel for interacting
+    * Some functions for BOT commands and some functions for the channels
