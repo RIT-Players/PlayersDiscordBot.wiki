@@ -1,14 +1,14 @@
 We will be project tracking with a Kanban board! (in Projects)
 Notes:
-* Everyone working on the bot will use their own bot to test (and run code locally).
-* Master locked so only the three of us can merge actual repos. Dev? Do whatever you want.
+- Everyone working on the bot will use their own bot to test (and run code locally).
+- Master locked so only the three of us can merge actual repos. Dev? Do whatever you want.
 Currently “boiler plate code”
 
 Requirements of the bot:
-* Scheduled postings! 
-* * (Not weird format, looks like a person said it).
-* Download any picture from historian pictures, and upload it to a folder on gdrive
-* * (NOT THE PUBLIC FOLDER, “To be Sorted”).
+- Scheduled postings! 
+    - (Not weird format, looks like a person said it).
+- Download any picture from historian pictures, and upload it to a folder on gdrive
+    - (NOT THE PUBLIC FOLDER, “To be Sorted”).
 Might not need to actually download and then upload.
 Archive Bot
 Folder structure of show and then channels.
