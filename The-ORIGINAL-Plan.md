@@ -22,6 +22,9 @@ Requirements of the bot:
     * Interest Tags
     * Special Event Tags
     * Admin add in bulk.
+    * Jared has this in progress?
+* Polling Bot
+    * Jared also has this in progress?
 * Fun fact generator, cleverbot? 
     * Not cleverbot, a list of predetermined questions you can ask.
     * Channel for interacting
