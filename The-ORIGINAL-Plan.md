@@ -29,3 +29,4 @@ Requirements of the bot:
     * Not cleverbot, a list of predetermined questions you can ask.
     * Channel for interacting
     * Some functions for BOT commands and some functions for the channels
+* Auto-assign Active Membership each week (and remove)
