@@ -11,8 +11,8 @@ Requirements of the bot:
     * (NOT THE PUBLIC FOLDER, “To be Sorted”).
 Might not need to actually download and then upload.
 -Archive Bot
-    -Folder structure of show and then channels.
-    -Similar to facebook message download. .json file?
+    - Folder structure of show and then channels.
+    - Similar to facebook message download. .json file?
 Search by naming convention and then return all the photos that fit that description.
 Might return a text document with links to all those photos that fit that.
 Self assignable roles
